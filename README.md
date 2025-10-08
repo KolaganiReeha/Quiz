@@ -20,7 +20,7 @@ A timed quiz application built with HTML, CSS, and JavaScript that tests users' 
 ## Installation & Usage 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/quiz-timer-app.git
+   git clone https://github.com/KolaganiReeha/Quiz.git
 2. Open the project:
 Navigate to the project folder
 Open index.html in any modern browser
